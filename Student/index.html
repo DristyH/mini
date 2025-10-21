@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Student Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Smart Student Dashboard</h1>
+    <p>All-in-one tool for students</p>
+  </header>
+
+  <div class="container">
+    <div class="card" id="grade-calculator">
+      <h2>Grade Calculator</h2>
+      <input type="number" id="marks" placeholder="Enter marks (0-100)">
+      <button onclick="calculateGrade()">Calculate Grade</button>
+      <div id="result"></div>
+    </div>
+
+    <div class="card" id="quiz">
+      <h2>Quiz Game</h2>
+      <p id="question">Click start to play!</p>
+      <div id="options"></div>
+      <button id="startQuizBtn" onclick="startQuiz()">Start Quiz</button>
+      <div id="quiz-result"></div>
+    </div>
+
+    <div class="card" id="contact-form">
+      <h2>Contact Form</h2>
+      <input type="text" id="name" placeholder="Your Name">
+      <input type="email" id="email" placeholder="Your Email">
+      <textarea id="message" rows="3" placeholder="Your Message"></textarea>
+      <button onclick="sendMessage()">Send</button>
+      <div id="form-result"></div>
+    </div>
+  </div>
+
+  <footer>Study!!</footer>
+
+  <script src="app.js">
+
+  </script>
+
+</body>
+</html>

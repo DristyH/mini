@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Utility Hub</title>
+  <link rel="stylesheet" href="style.css">
+  <style></style>
+</head>
+<body>
+  <header>
+    <h1>Smart Utility Hub</h1>
+    <p>All-in-one mini web tool for everyone</p>
+  </header>
+
+  <div class="container">
+    <div class="card">
+      <h2>BMI Calculator</h2>
+      <input type="number" id="weight" placeholder="Enter weight (kg)">
+      <input type="number" id="height" placeholder="Enter height (cm)">
+      <button onclick="calculateBMI()">Calculate BMI</button>
+      <div id="bmi-result"></div>
+    </div>
+
+    <div class="card">
+      <h2>Countdown Timer</h2>
+      <input type="number" id="seconds" placeholder="Enter seconds">
+      <div class="timer-buttons">
+        <button onclick="startTimer()">Start</button>
+        <button onclick="stopTimer()">Stop</button>
+      </div>
+      <div id="timer-display">00:00</div>
+    </div>
+
+  <footer>Maintain weight by exercising!!</footer>
+
+  <script src="app.js"></script>
+
+</body>
+</html>
